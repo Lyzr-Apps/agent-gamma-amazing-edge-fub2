@@ -1,0 +1,45 @@
+{
+  "agent_name": "Visualization Agent",
+  "agent_id": "69a18080c9b0fb4e32c2e6c5",
+  "description": "Generates chart specifications (bar, line, scatter, heatmap, histogram) with titles, axis labels, and descriptions based on data characteristics and user queries.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "charts": [
+      {
+        "chart_type": "string",
+        "title": "string",
+        "x_axis": "string",
+        "y_axis": "string",
+        "description": "string",
+        "data_points": [
+          {
+            "label": "string",
+            "value": "number"
+          }
+        ],
+        "color_suggestion": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "charts": [
+      {
+        "chart_type": "bar",
+        "title": "Revenue by Product Category",
+        "x_axis": "Category",
+        "y_axis": "Revenue ($)",
+        "description": "Bar chart comparing total revenue across product categories, showing Electronics as the top performer",
+        "data_points": [
+          {"label": "Electronics", "value": 450000},
+          {"label": "Clothing", "value": 320000},
+          {"label": "Home & Garden", "value": 210000}
+        ],
+        "color_suggestion": "#3b82f6"
+      }
+    ],
+    "summary": "Generated 5 charts covering revenue distribution, trends, category comparisons, and customer segmentation"
+  }
+}

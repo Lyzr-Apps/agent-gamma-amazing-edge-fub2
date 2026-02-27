@@ -1,0 +1,72 @@
+{
+  "agent_name": "Pattern & Anomaly Agent",
+  "agent_id": "69a1807f32701b6617081f9f",
+  "description": "Identifies trends, correlations, seasonal patterns, clusters, and flags statistical outliers and anomalies in the dataset.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trends": [
+      {
+        "title": "string",
+        "description": "string",
+        "confidence": "string",
+        "affected_columns": ["string"]
+      }
+    ],
+    "anomalies": [
+      {
+        "title": "string",
+        "description": "string",
+        "severity": "string",
+        "affected_columns": ["string"]
+      }
+    ],
+    "correlations": [
+      {
+        "title": "string",
+        "description": "string",
+        "strength": "string",
+        "columns": ["string"]
+      }
+    ],
+    "clusters": [
+      {
+        "title": "string",
+        "description": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "trends": [
+      {
+        "title": "Revenue Growth Trend",
+        "description": "Revenue shows a consistent upward trend of 12% month-over-month over the past 6 months",
+        "confidence": "high",
+        "affected_columns": ["revenue", "date"]
+      }
+    ],
+    "anomalies": [
+      {
+        "title": "Spike in Returns",
+        "description": "Returns spiked to 3x the average in March 2024, potentially due to a product recall",
+        "severity": "critical",
+        "affected_columns": ["returns", "date"]
+      }
+    ],
+    "correlations": [
+      {
+        "title": "Price-Quantity Correlation",
+        "description": "Strong negative correlation between unit price and quantity sold",
+        "strength": "strong",
+        "columns": ["unit_price", "quantity"]
+      }
+    ],
+    "clusters": [
+      {
+        "title": "High-Value Customer Segment",
+        "description": "A cluster of customers with above-average purchase frequency and order value"
+      }
+    ]
+  }
+}

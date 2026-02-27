@@ -1,0 +1,64 @@
+{
+  "agent_name": "Data Profiler Agent",
+  "agent_id": "69a1807fbac70a53cdb1abaf",
+  "description": "Examines uploaded dataset to generate schema overview, column statistics, data types, missing values, distributions, and summary metrics.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "total_rows": "number",
+      "total_columns": "number",
+      "missing_values_percentage": "number",
+      "data_types": [
+        {
+          "column": "string",
+          "type": "string",
+          "unique_count": "number",
+          "missing_count": "number"
+        }
+      ]
+    },
+    "column_statistics": [
+      {
+        "column_name": "string",
+        "mean": "string",
+        "median": "string",
+        "std_dev": "string",
+        "min_value": "string",
+        "max_value": "string",
+        "distribution_description": "string"
+      }
+    ],
+    "key_observations": ["string"]
+  },
+  "example_response": {
+    "summary": {
+      "total_rows": 1000,
+      "total_columns": 12,
+      "missing_values_percentage": 3.5,
+      "data_types": [
+        {
+          "column": "age",
+          "type": "integer",
+          "unique_count": 65,
+          "missing_count": 12
+        }
+      ]
+    },
+    "column_statistics": [
+      {
+        "column_name": "age",
+        "mean": "35.42",
+        "median": "34.0",
+        "std_dev": "12.18",
+        "min_value": "18",
+        "max_value": "85",
+        "distribution_description": "Right-skewed distribution with peak around 30-35 age range"
+      }
+    ],
+    "key_observations": [
+      "Dataset contains 1000 rows and 12 columns with 3.5% overall missing values"
+    ]
+  }
+}

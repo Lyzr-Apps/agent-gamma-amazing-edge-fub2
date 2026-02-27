@@ -1,0 +1,52 @@
+{
+  "app_name": "DataLens",
+  "description": "Agentic Data Analysis App",
+  "pattern": "manager-subagent",
+  "agents": {
+    "analysis_coordinator": {
+      "agent_id": "69a1809c71517abcd697bd23",
+      "name": "Analysis Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "69a1807fbac70a53cdb1abaf",
+        "69a1807f32701b6617081f9f",
+        "69a18080c9b0fb4e32c2e6c5"
+      ]
+    },
+    "data_profiler_agent": {
+      "agent_id": "69a1807fbac70a53cdb1abaf",
+      "name": "Data Profiler Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    "pattern_anomaly_agent": {
+      "agent_id": "69a1807f32701b6617081f9f",
+      "name": "Pattern & Anomaly Agent",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    "visualization_agent": {
+      "agent_id": "69a18080c9b0fb4e32c2e6c5",
+      "name": "Visualization Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95
+    }
+  },
+  "workflow": {
+    "entry_agent": "69a1809c71517abcd697bd23",
+    "flow": "input -> analysis_coordinator -> [data_profiler_agent, pattern_anomaly_agent, visualization_agent] -> output"
+  }
+}

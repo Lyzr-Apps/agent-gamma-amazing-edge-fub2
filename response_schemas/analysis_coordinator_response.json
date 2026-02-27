@@ -1,0 +1,186 @@
+{
+  "agent_name": "Analysis Coordinator",
+  "agent_id": "69a1809c71517abcd697bd23",
+  "description": "Coordinates sub-agents to perform comprehensive data analysis; routes user queries, aggregates profiling, pattern detection, and visualization outputs into a unified analysis report.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_summary": "string",
+    "data_profile": {
+      "summary": {
+        "total_rows": "number",
+        "total_columns": "number",
+        "missing_values_percentage": "number",
+        "data_types": [
+          {
+            "column": "string",
+            "type": "string",
+            "unique_count": "number",
+            "missing_count": "number"
+          }
+        ]
+      },
+      "column_statistics": [
+        {
+          "column_name": "string",
+          "mean": "string",
+          "median": "string",
+          "std_dev": "string",
+          "min_value": "string",
+          "max_value": "string",
+          "distribution_description": "string"
+        }
+      ],
+      "key_observations": [
+        "string"
+      ]
+    },
+    "patterns_and_anomalies": {
+      "trends": [
+        {
+          "title": "string",
+          "description": "string",
+          "confidence": "string",
+          "affected_columns": [
+            "string"
+          ]
+        }
+      ],
+      "anomalies": [
+        {
+          "title": "string",
+          "description": "string",
+          "severity": "string",
+          "affected_columns": [
+            "string"
+          ]
+        }
+      ],
+      "correlations": [
+        {
+          "title": "string",
+          "description": "string",
+          "strength": "string",
+          "columns": [
+            "string"
+          ]
+        }
+      ],
+      "clusters": [
+        {
+          "title": "string",
+          "description": "string"
+        }
+      ]
+    },
+    "visualizations": {
+      "charts": [
+        {
+          "chart_type": "string",
+          "title": "string",
+          "x_axis": "string",
+          "y_axis": "string",
+          "description": "string",
+          "data_points": [
+            {
+              "label": "string",
+              "value": "number"
+            }
+          ],
+          "color_suggestion": "string"
+        }
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "analysis_summary": "sample string",
+    "data_profile": {
+      "summary": {
+        "total_rows": 0,
+        "total_columns": 0,
+        "missing_values_percentage": 0,
+        "data_types": [
+          {
+            "column": "sample string",
+            "type": "sample string",
+            "unique_count": 0,
+            "missing_count": 0
+          }
+        ]
+      },
+      "column_statistics": [
+        {
+          "column_name": "sample string",
+          "mean": "sample string",
+          "median": "sample string",
+          "std_dev": "sample string",
+          "min_value": "sample string",
+          "max_value": "sample string",
+          "distribution_description": "sample string"
+        }
+      ],
+      "key_observations": [
+        "sample string"
+      ]
+    },
+    "patterns_and_anomalies": {
+      "trends": [
+        {
+          "title": "sample string",
+          "description": "sample string",
+          "confidence": "sample string",
+          "affected_columns": [
+            "sample string"
+          ]
+        }
+      ],
+      "anomalies": [
+        {
+          "title": "sample string",
+          "description": "sample string",
+          "severity": "sample string",
+          "affected_columns": [
+            "sample string"
+          ]
+        }
+      ],
+      "correlations": [
+        {
+          "title": "sample string",
+          "description": "sample string",
+          "strength": "sample string",
+          "columns": [
+            "sample string"
+          ]
+        }
+      ],
+      "clusters": [
+        {
+          "title": "sample string",
+          "description": "sample string"
+        }
+      ]
+    },
+    "visualizations": {
+      "charts": [
+        {
+          "chart_type": "sample string",
+          "title": "sample string",
+          "x_axis": "sample string",
+          "y_axis": "sample string",
+          "description": "sample string",
+          "data_points": [
+            {
+              "label": "sample string",
+              "value": 0
+            }
+          ],
+          "color_suggestion": "sample string"
+        }
+      ],
+      "summary": "sample string"
+    }
+  }
+}
